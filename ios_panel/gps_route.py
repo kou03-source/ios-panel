@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Build timed GPX tracks from geographical routes."""
 
 from dataclasses import dataclass

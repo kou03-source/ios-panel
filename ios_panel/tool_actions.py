@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Argument lists for the file and device operations exposed by the GUI."""
 
 from dataclasses import dataclass

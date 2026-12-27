@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Validate form values and create argument vectors without shell quoting."""
 
 import math

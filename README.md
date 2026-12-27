@@ -6,6 +6,8 @@ iOS Panel reads the installed command line tool at start-up and turns all **303 
 
 > The interface is in Japanese. The source code and this README are in English.
 
+**License:** [GPL-3.0-or-later](LICENSE)
+
 ---
 
 ## Highlights
@@ -155,7 +157,11 @@ Generated folders (`.venv/`, `.runtime/`, `.tools/`, `.map-cache/`) are ignored 
 
 ## License
 
-No license file has been added to this repository yet. iOS Panel drives and links against [pymobiledevice3](https://github.com/doronz88/pymobiledevice3), which is licensed under **GPL-3.0-or-later**; review that license before redistributing.
+iOS Panel is free software: you can redistribute it and/or modify it under the terms of the **GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version** (GPL-3.0-or-later).
+
+It is distributed in the hope that it will be useful, but **without any warranty**; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the [LICENSE](LICENSE) file for the full text.
+
+This project drives and links against [pymobiledevice3](https://github.com/doronz88/pymobiledevice3), which is also licensed under GPL-3.0-or-later.
 
 ---
 
@@ -245,4 +251,8 @@ Windows では、macOS 専用の `--native`、`--vdm`、`--exclusive-usb` など
 
 ## ライセンス
 
-このリポジトリにはまだライセンスファイルを置いていません。iOS Panel は **GPL-3.0-or-later** の [pymobiledevice3](https://github.com/doronz88/pymobiledevice3) を利用し、一部を直接読み込んでいます。再配布する前にそのライセンスを確認してください。
+iOS Panel はフリーソフトウェアです。**GNU 一般公衆利用許諾書（GPL）第 3 版、またはそれ以降の版**（GPL-3.0-or-later）の条件の下で、再配布および改変ができます。
+
+本ソフトウェアは有用であることを願って配布されますが、**いかなる保証もありません**。商品性や特定目的への適合性についての黙示的な保証すら含みません。全文は [LICENSE](LICENSE) を参照してください。
+
+このプロジェクトは、同じく GPL-3.0-or-later の [pymobiledevice3](https://github.com/doronz88/pymobiledevice3) を利用し、一部を直接読み込んでいます。

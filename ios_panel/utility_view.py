@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Dedicated screens for Windows and browser utilities."""
 
 from contextlib import suppress

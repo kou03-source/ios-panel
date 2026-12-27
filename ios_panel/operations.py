@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Japanese labels, common tasks, and release-specific compatibility hints."""
 
 CATEGORIES = {

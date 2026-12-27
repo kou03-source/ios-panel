@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Windows browser video for the pinned pymobiledevice3 screen server."""
 
 import asyncio

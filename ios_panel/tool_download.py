@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Fetch a pinned portable release without starting it."""
 
 import argparse

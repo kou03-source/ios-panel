@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Background processes, optional terminal mode, and independent output streams."""
 
 import codecs

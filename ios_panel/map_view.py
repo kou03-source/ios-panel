@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Interactive Web Mercator map with an offline coastline and on-demand street tiles."""
 
 from collections import OrderedDict

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Run the pinned CLI in a subprocess. Its argument vector arrives outside the command line."""
 
 import _thread

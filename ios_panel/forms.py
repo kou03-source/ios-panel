@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Tk widgets generated from the command's declared parameters."""
 
 from pathlib import Path

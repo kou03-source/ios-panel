@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Windows integrations for public iOS-related projects."""
 
 from dataclasses import dataclass

@@ -1,4 +1,5 @@
-﻿# Windows PowerShell 5.1 reads this file as UTF-8 with a BOM.
+﻿# SPDX-License-Identifier: GPL-3.0-or-later
+# Windows PowerShell 5.1 reads this file as UTF-8 with a BOM.
 $ErrorActionPreference = 'Stop'
 $project = $PSScriptRoot
 $runtime = Join-Path $project '.runtime'

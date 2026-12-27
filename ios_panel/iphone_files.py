@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Read local Apple file metadata without extracting or executing its contents."""
 
 import argparse

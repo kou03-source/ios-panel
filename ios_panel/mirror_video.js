@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Inserted before pymobiledevice3's viewer starts its video stream.
 const videoPage = new URL(location.href);
 const compatibleVideo = videoPage.searchParams.get('video') !== 'hevc';
