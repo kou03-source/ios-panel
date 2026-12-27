@@ -1,0 +1,8 @@
+.venv/
+.runtime/
+__pycache__/
+*.pyc
+startup-error.txt
+.map-cache/
+.tools/
+.tool-paths.json
